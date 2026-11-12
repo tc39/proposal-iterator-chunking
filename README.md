@@ -3,12 +3,14 @@ Iterator Chunking
 
 A TC39 proposal to consume an iterator as either overlapping or non-overlapping subsequences of configurable size.
 
-**Stage:** 3. Further advancement is dependent on 2 or more shipping implementations.
+**Stage:** 4. Further advancement is dependent on 2 or more shipping implementations.
 
 **Specification:** https://tc39.es/proposal-iterator-chunking/
 
 ## presentations to committee
 
+* [September 2026](https://docs.google.com/presentation/d/1K9Hf1w5tYEbU2o5CUZPj1m0JtBmKcugVf-_OfGW1jms)
+* May 2026 (no slides)
 * [September 2025](https://docs.google.com/presentation/d/12QAd-b2rPY5OC82ZwPCcDfGgzSfeSwdbcEoctUqQGss)
 * [July 2025](https://docs.google.com/presentation/d/17qDtY-2Qawt7SeKoY7Rezea-A_hAuwhx2QHJ9MCZ7as)
 * [May 2025](https://docs.google.com/presentation/d/1Mse7PDM0vcMg4Ag_SK1_OGwVwrJuVxKz-qaWj2RyX8o)
